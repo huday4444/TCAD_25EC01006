@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+*.tdr
+*.log
+*.out
+*.err
+*.job
+*.sta
+*.sav
+*.prf
+*.BAK
+*.backup
+.DS_Store
+Thumbs.db
